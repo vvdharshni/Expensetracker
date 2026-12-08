@@ -1,0 +1,12 @@
+{
+  "name": "expenseflow",
+  "version": "1.0.0",
+  "description": "Expense Tracker Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "*"
+  }
+}
